@@ -1,0 +1,2 @@
+# lnssg
+lottery new safe
